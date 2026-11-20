@@ -1,0 +1,34 @@
+{
+ "region": "경남 거창군 거창읍",
+ "nameEn": "Changwon National University Geochang Campus",
+ "added": "2026-11-01T02:27",
+ "rank": 183,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "DGIST",
+   "campus": "대구경북과학기술원",
+   "km": 49.3
+  },
+  {
+   "code": "KBCH",
+   "campus": "경북보건대학교",
+   "km": 53.8
+  },
+  {
+   "code": "GIMCHEON",
+   "campus": "김천대학교",
+   "km": 53.9
+  },
+  {
+   "code": "JHC",
+   "campus": "진주보건대학교",
+   "km": 54.8
+  },
+  {
+   "code": "KEIMYUNG",
+   "campus": "계명대학교 성서캠퍼스",
+   "km": 55.4
+  }
+ ]
+}
